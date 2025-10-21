@@ -1,0 +1,76 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-image",
+      "description": "A vibrant image showing diverse people collaborating and using social media.",
+      "imageUrl": "https://images.unsplash.com/photo-1579389083078-4e7018379f7e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzb2NpYWwlMjBtZWRpYSUyMGNvbGxhYm9yYXRpb258ZW58MHx8fHwxNzYwODkxNzE4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "social media collaboration"
+    },
+    {
+      "id": "intro-1",
+      "description": "An influencer taking a picture of food.",
+      "imageUrl": "https://images.unsplash.com/photo-1726066012749-f81bf4422d4e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxpbmZsdWVuY2VyJTIwbWFya2V0aW5nfGVufDB8fHx8MTc2MDg2ODAwMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "influencer marketing"
+    },
+    {
+      "id": "intro-2",
+      "description": "A brand manager looking at analytics on a dashboard.",
+      "imageUrl": "https://images.unsplash.com/photo-1686061592689-312bbfb5c055?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtYXJrZXRpbmclMjBhbmFseXRpY3N8ZW58MHx8fHwxNzYwODkzNTA0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "marketing analytics"
+    },
+    {
+      "id": "intro-3",
+      "description": "A collage of social media posts.",
+      "imageUrl": "https://images.unsplash.com/photo-1563986768494-4dee2763ff3f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c29jaWFsJTIwbWVkaWF8ZW58MHx8fHwxNzYwODM5NjkyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "social media"
+    },
+    {
+      "id": "profile-1",
+      "description": "Profile picture for an admin user, Jane Doe.",
+      "imageUrl": "https://images.unsplash.com/photo-1557053908-4793c484d06f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx3b21hbiUyMHBvcnRyYWl0fGVufDB8fHx8MTc2MDgzNjQ2Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman portrait"
+    },
+    {
+      "id": "profile-2",
+      "description": "Profile picture for a brand representative, John Smith.",
+      "imageUrl": "https://images.unsplash.com/photo-1522556189639-b150ed9c4330?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxtYW4lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjA4MzQ4MTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man portrait"
+    },
+    {
+      "id": "profile-3",
+      "description": "Profile picture for an influencer, Alex Ray.",
+      "imageUrl": "https://images.unsplash.com/photo-1484863137850-59afcfe05386?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwZXJzb24lMjBzbWlsaW5nfGVufDB8fHx8MTc2MDg2MDcxNXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person smiling"
+    },
+    {
+      "id": "profile-4",
+      "description": "Profile picture for an influencer, Maria Garcia.",
+      "imageUrl": "https://images.unsplash.com/photo-1501441858156-e505fb04bfbc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx3b21hbiUyMHN1bmdsYXNzZXN8ZW58MHx8fHwxNzYwODkxNzE4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman sunglasses"
+    },
+    {
+      "id": "profile-5",
+      "description": "Profile picture for an influencer, Chen Wei.",
+      "imageUrl": "https://images.unsplash.com/photo-1627554785796-f9646d15c2da?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtYW4lMjBnbGFzc2VzfGVufDB8fHx8MTc2MDg1MjA3MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man glasses"
+    },
+    {
+      "id": "campaign-1",
+      "description": "Campaign image for a new sneaker launch.",
+      "imageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxydW5uaW5nJTIwc2hvZXN8ZW58MHx8fHwxNzYwODQ4ODY1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "running shoes"
+    },
+    {
+      "id": "campaign-2",
+      "description": "Campaign image for a new skincare product.",
+      "imageUrl": "https://images.unsplash.com/photo-1585652757141-8837d676fac8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxza2luY2FyZSUyMHByb2R1Y3R8ZW58MHx8fHwxNzYwODU1MTEwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "skincare product"
+    },
+    {
+      "id": "campaign-3",
+      "description": "Campaign image for a new tech gadget.",
+      "imageUrl": "https://images.unsplash.com/photo-1617043983671-adaadcaa2460?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzbWFydCUyMHdhdGNofGVufDB8fHx8MTc2MDg0NTgzOXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "smart watch"
+    }
+  ]
+}
